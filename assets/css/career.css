@@ -7,3 +7,15 @@
 @media(max-width:720px){.page-head h1{font-size:clamp(2.1rem,8.6vw,3.2rem);overflow-wrap:break-word}}
 @media(max-width:720px){.nav-wrap{position:relative}nav{font-size:12px;gap:12px}nav a{padding:6px 0;white-space:nowrap}nav .nav-contact{position:absolute;right:0;top:16px;font-size:11px;white-space:nowrap;padding:0}}
 @media(max-width:380px){.brand{font-size:12px;gap:8px}nav .nav-contact{font-size:10px}}
+
+/* Technical case studies */
+.additional-work{margin:22px 0 0;font-size:14px;color:var(--muted)}
+.pipeline{list-style:none;padding:0!important;display:grid;grid-template-columns:1fr 1fr;gap:12px;counter-reset:step}
+.pipeline li{margin:0;padding:18px;border:1px solid var(--line);border-radius:10px;background:#edf1e8}
+.pipeline strong,.pipeline span{display:block}.pipeline strong{color:var(--green);font-size:15px}.pipeline span{font-size:13px;margin-top:7px}
+.decision-list dt{font-weight:700;color:var(--ink);margin-top:18px;font-size:15px}.decision-list dd{margin:5px 0 15px;font-size:15px;color:var(--muted)}
+.wide-prose{max-width:850px;padding-bottom:70px}.prose .actions{margin-bottom:24px}
+pre{padding:20px;background:#e7ece3;overflow:auto;border-radius:8px;font-size:13px}code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+nav a[aria-current=page]{text-decoration:underline;text-underline-offset:6px}
+@media(min-width:1001px){.cards .mini-card:last-child{grid-column:auto}}
+@media(max-width:480px){.pipeline{grid-template-columns:1fr}.hero h1{font-size:39px}.proof-strip strong{font-size:17px}.brand{font-size:12px}}
