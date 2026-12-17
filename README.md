@@ -25,16 +25,16 @@ From the repository root:
 python -m http.server 8000
 ```
 
-Open http://localhost:8000. Plain HTML, CSS and JavaScript; no build step.
+Open http://localhost:8000. Plain HTML and CSS; no build step.
 
 ## Maintain the site
 
 - `index.html`: homepage
-- `projects/`: project case studies
-- `experience/`, `cv/`, `publications/`: career and publication pages
-- `files/Sukrut_Shishupal_Resume.pdf`: downloadable CV
-- `assets/css/career.css`: styling
-- `assets/js/career.js`: navigation enhancement
+- `projects/`: project list and one page per project
+- `publications/`, `talks/`, `cv/`: publications, talks, CV and contact
+- `experience/`, `teaching/`: redirects to the CV page
+- `files/Sukrut_Shishupal_Resume.pdf`: downloadable résumé
+- `assets/css/site.css`: styling
 
 GitHub Pages serves the root of the `main` branch, so files must sit at the top level
 of this repository, not inside an uploaded folder.
